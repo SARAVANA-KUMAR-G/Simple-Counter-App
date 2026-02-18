@@ -1,0 +1,29 @@
+h1{
+    font-size: 5em;
+    text-align: center;
+    margin: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#num{
+    padding: 15px;
+    font-size: 7em;
+    text-align: center;
+    margin: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.btn{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 10px 15px;
+    background-color: hsl(180, 100%, 70%);
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background-color 0.5s;
+}
+#cont{
+    text-align: center;
+}
+.btn:hover{
+    background-color: hsl(180, 100%, 85%);
+}
